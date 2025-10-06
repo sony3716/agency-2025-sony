@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowthLab - Digital Marketing Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">GrowthLab</div>
+        <a href="#contact" class="cta-btn">Let's Grow Your Brand</a>
+    </header>
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <div class="nav-dot active" data-section="hero"></div>
+        <div class="nav-dot" data-section="services"></div>
+        <div class="nav-dot" data-section="case-studies"></div>
+        <div class="nav-dot" data-section="contact"></div>
+    </nav>
+
+    <!-- Dark Mode Toggle -->
+    <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙</button>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero visible">
+        <div class="container">
+            <h1>Transform Your Digital Presence</h1>
+            <p>We turn ambitious brands into digital success stories through data-driven marketing strategies</p>
+            
+            <div class="growth-visual">
+                <div class="growth-bar"></div>
+                <div class="growth-bar"></div>
+                <div class="growth-bar"></div>
+                <div class="growth-bar"></div>
+                <div class="growth-bar"></div>
+            </div>
+            
+            <a href="#services" class="cta-btn">Start Your Growth Journey</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2>Our Growth Services</h2>
+            <div class="services-grid">
+                <div class="service-card" onclick="flipCard(this)">
+                    <div class="service-icon">🚀</div>
+                    <h3>SEO Optimization</h3>
+                    <p>Boost your organic visibility and drive qualified traffic with our advanced SEO strategies and technical optimization.</p>
+                </div>
+                
+                <div class="service-card" onclick="flipCard(this)">
+                    <div class="service-icon">📊</div>
+                    <h3>Paid Advertising</h3>
+                    <p>Maximize ROI with targeted campaigns across Google, Facebook, and LinkedIn. Data-driven approach for optimal results.</p>
+                </div>
+                
+                <div class="service-card" onclick="flipCard(this)">
+                    <div class="service-icon">📱</div>
+                    <h3>Social Media</h3>
+                    <p>Build engaged communities and amplify your brand voice across all social platforms with creative content strategies.</p>
+                </div>
+                
+                <div class="service-card" onclick="flipCard(this)">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Design</h3>
+                    <p>Create stunning, conversion-optimized websites that deliver exceptional user experiences and drive business growth.</p>
+                </div>
+                
+                <div class="service-card" onclick="flipCard(this)">
+                    <div class="service-icon">🧑‍💻</div>
+                    <h3>Web Development</h3>
+                    <p>Creating professional and responsive websites for clients using WordPress or custom front-end technologies like HTML, CSS, and JavaScript to build modern, user-friendly web experiences.</p>
+                </div>
+
+                <div class="service-card" onclick="flipCard(this)">
+                    <div class="service-icon">🧠</div>
+                    <h3>Digital Marketing</h3>
+                    <p>Helping businesses grow online by creating and managing campaigns on Facebook Ads, Google Ads, and Email Marketing to reach more customers and increase sales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="section case-studies">
+        <div class="container">
+            <h2>Success Stories</h2>
+            <div class="case-slider">
+                <div class="case-card">
+                    <h3>TechStart Inc.</h3>
+                    <p>Complete digital transformation for a B2B SaaS startup</p>
+                    <div class="case-metric">
+                        <div class="metric">
+                            <div class="metric-value">340%</div>
+                            <div class="metric-label">Traffic Growth</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">180%</div>
+                            <div class="metric-label">Lead Increase</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">$2.4M</div>
+                            <div class="metric-label">Revenue Generated</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <h3>EcoFashion Co.</h3>
+                    <p>Sustainable fashion brand's social media revolution</p>
+                    <div class="case-metric">
+                        <div class="metric">
+                            <div class="metric-value">500%</div>
+                            <div class="metric-label">Social Growth</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">85%</div>
+                            <div class="metric-label">Engagement Rate</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">$1.8M</div>
+                            <div class="metric-label">Sales Boost</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <h3>HealthTech Pro</h3>
+                    <p>Medical device company's digital marketing overhaul</p>
+                    <div class="case-metric">
+                        <div class="metric">
+                            <div class="metric-value">220%</div>
+                            <div class="metric-label">Conversion Rate</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">65%</div>
+                            <div class="metric-label">Cost Reduction</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">$3.2M</div>
+                            <div class="metric-label">Pipeline Value</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2>Ready to Grow?</h2>
+            <p>Let's discuss how we can accelerate your digital growth</p>
+            
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Company Name" required>
+                    <input type="tel" placeholder="Phone Number">
+                </div>
+                <textarea placeholder="Tell us about your growth goals..." required></textarea>
+                <button type="submit" class="submit-btn">Start Our Partnership</button>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
